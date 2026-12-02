@@ -70,6 +70,7 @@ If (интервью завершено?) → Convert to File → Yandex Disk (U
 
 - Пример протокола: [example_protocol.md](example_protocol.md)
 
+https://github.com/user-attachments/assets/f6e2ba92-973e-4461-a405-7ee439459e9b
 
 
 ## Дорожная карта
