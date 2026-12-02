@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/8232f376-1b63-4bcd-8443-48625ec25de4
+
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 ![n8n](https://img.shields.io/badge/n8n-1.x-orange)
 
@@ -68,8 +72,10 @@ If (интервью завершено?) → Convert to File → Yandex Disk (U
 
 ## Демо
 
-- Пример протртокола: [example_protocol.md](example_protocol.md)
-- Видео-демо: [ссылка появится]
+- Пример протокола: [example_protocol.md](example_protocol.md)
+
+https://github.com/user-attachments/assets/0eb28c70-a2bb-4279-a573-687f6019f8b5
+
 
 ## Дорожная карта
 
